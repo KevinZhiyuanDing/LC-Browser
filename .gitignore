@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+
+# dependencies / build output
+node_modules/
+dist/
+
+# vite / ts caches
+.vite/
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
